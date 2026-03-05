@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"com.example.javadoclistycitylab6","l":"City"},{"p":"com.example.javadoclistycitylab6","l":"CityList"}];updateSearchResults();
